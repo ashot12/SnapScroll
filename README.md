@@ -29,13 +29,13 @@ Grab the latest `SnapScroll-vX.Y.Z.zip` from the **[Releases page](../../release
 
 | Action | How |
 |---|---|
-| Capture an area | **PrtSc**, drag a box, then pick from the menu (Enter = Copy + Save) |
+| Capture an area | **PrtSc**, drag a box, then pick from the menu (Enter = Copy only) |
 | Capture a whole monitor | **PrtSc**, then single-click |
 | Scrolling capture | **Shift+PrtSc** (or press **S** on the capture screen) |
 | Cancel anything | **Esc** or right-click |
 | Options | Right-click the tray icon |
 
-After you select an area, the menu offers **Copy + Save**, **Copy only**, **Save as…**, **Edit / markup…** and **Scrolling capture…**
+After you select an area, the menu offers **Copy only**, **Copy + Save**, **Save as…**, **Edit / markup…** and **Scrolling capture…**
 
 Screenshots are saved as PNG to `Pictures\SnapScroll`. You can change the folder from the tray menu. Alt+PrtSc and Win+PrtSc keep their normal Windows behavior.
 

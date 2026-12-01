@@ -17,9 +17,9 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("SnapScroll")]
 [assembly: AssemblyProduct("SnapScroll")]
-[assembly: AssemblyVersion("0.3.0.0")]
-[assembly: AssemblyFileVersion("0.3.0.0")]
-[assembly: AssemblyInformationalVersion("0.3.0-beta")]
+[assembly: AssemblyVersion("0.3.1.0")]
+[assembly: AssemblyFileVersion("0.3.1.0")]
+[assembly: AssemblyInformationalVersion("0.3.1-beta")]
 
 namespace SnapScroll
 {
@@ -688,8 +688,8 @@ namespace SnapScroll
 
             menu = new ContextMenuStrip();
             menu.ShowImageMargin = false;
-            AddItem("&Copy + Save", "Enter", CaptureAction.CopySave);
-            AddItem("Copy &only", "", CaptureAction.Copy);
+            AddItem("&Copy only", "Enter", CaptureAction.Copy);
+            AddItem("Copy + Sa&ve", "", CaptureAction.CopySave);
             AddItem("&Save as...", "", CaptureAction.SaveAs);
             AddItem("&Edit / markup...", "", CaptureAction.Edit);
             menu.Items.Add(new ToolStripSeparator());
@@ -778,7 +778,7 @@ namespace SnapScroll
         {
             if (e.KeyCode == Keys.Escape) HandleEscape();
             else if (e.KeyCode == Keys.S) StartScrolling();
-            else if (e.KeyCode == Keys.Enter && !sel.IsEmpty) { menuChose = true; menu.Close(); Finish(CaptureAction.CopySave); }
+            else if (e.KeyCode == Keys.Enter && !sel.IsEmpty) { menuChose = true; menu.Close(); Finish(CaptureAction.Copy); }
             base.OnKeyDown(e);
         }
 

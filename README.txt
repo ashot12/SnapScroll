@@ -10,8 +10,8 @@ RUN
 CAPTURE
   PrtSc ............ freezes the screen, then drag a box (click once = whole monitor)
   After you release, a menu pops up:
-     Copy + Save (Enter)      copy to clipboard AND save a PNG
-     Copy only
+     Copy only (Enter)        copy to the clipboard
+     Copy + Save              copy to clipboard AND save a PNG
      Save as...
      Edit / markup...         opens the editor
      Scrolling capture...     (see below)

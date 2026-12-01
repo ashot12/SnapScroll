@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 (beta)
+
+- The capture menu now lists **Copy only** first and **Copy + Save** second. Pressing **Enter** after selecting an area now copies without saving a file.
+
 ## 0.3.0 (beta)
 
 - **Resize anything.** A selected object shows handles: drag them to fine-tune its size.
