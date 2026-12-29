@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnapScroll: free scrolling screenshot tool for Windows</title>
+<meta name="description" content="SnapScroll is a free, tiny screenshot tool for Windows 10 and 11. Capture an area, a whole monitor or a long scrolling page, then mark it up. No installer, no account.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SnapScroll: free scrolling screenshot tool for Windows">
+<meta property="og:description" content="Capture an area, a whole monitor or a long scrolling page, then mark it up. One small file, no installer.">
+<meta name="theme-color" content="#ffd600">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SnapScroll","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","description":"A tiny screenshot tool for Windows with region capture, scrolling capture and simple markup.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":"https://github.com/ashot12/SnapScroll"}</script>
+<link rel="stylesheet" href="style.css">
+<script src="latest.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="icon.png" alt="" width="36" height="36">SnapScroll</a>
+  <nav><a class="opt" href="#markup">Markup</a><a class="opt" href="#safety">Safety</a><a href="https://github.com/ashot12/SnapScroll">GitHub</a></nav>
+</header>
+
+<main>
+<div class="top">
+  <section class="hero">
+    <h1>Screenshot the whole page, not just the part you can see</h1>
+    <p class="lead">SnapScroll is a free screenshot tool for Windows. Click one corner, scroll as far as you like, click the other corner. You get one long image, ready to mark up.</p>
+    <a class="btn" data-download href="https://github.com/ashot12/SnapScroll/releases/download/v0.3.1/SnapScroll-v0.3.1.zip">Download for Windows</a>
+    <p class="fine">Version <span data-version>0.3.1</span> beta, <span data-size>64 KB</span> zip, for Windows 10 and 11. Unzip it and run SnapScroll.exe. Windows will warn that it doesn't recognize the app; <a href="#safety">here's why</a>.</p>
+  </section>
+
+  <figure class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 520 1500" role="img" aria-label="Illustration: one long screenshot of a web page about ocean depth, running from the sunny surface down to the sea floor">
+        <defs>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27b3e8"/><stop offset=".3" stop-color="#1877f2"/><stop offset=".62" stop-color="#123b9c"/><stop offset="1" stop-color="#0a1440"/></linearGradient>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9be1ff"/><stop offset="1" stop-color="#e4f7ff"/></linearGradient>
+          <radialGradient id="glow"><stop offset="0" stop-color="#ffe875" stop-opacity=".75"/><stop offset="1" stop-color="#ffe875" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="520" height="260" fill="url(#sky)"/>
+        <circle cx="420" cy="90" r="42" fill="#ffd600"/>
+        <path d="M40 126q8-26 34-20 14-28 44-12 30-6 32 32z" fill="#fff"/>
+        <text x="40" y="66" class="t1" fill="#0a1440">How deep is the ocean?</text>
+        <path d="M0 232q65-22 130 0t130 0 130 0 130 0v1268H0z" fill="url(#sea)"/>
+        <!-- boat -->
+        <path d="M214 214h112l-20 34h-76z" fill="#e81e25"/><path d="M270 214h56l-20 34h-36z" fill="#b5141c"/>
+        <path d="M266 206v-78l-46 78z" fill="#fff"/><path d="M274 206v-92l50 92z" fill="#dfeaf2"/><path d="M267 112h6v104h-6z" fill="#5b3420"/>
+        <!-- light shafts -->
+        <path d="M330 250l60 0 -80 330h-120zM440 250h40l-10 270h-90z" fill="#fff" opacity=".1"/>
+        <text x="40" y="318" class="t2">Sunlight zone</text><text x="40" y="346" class="t3">Surface to 200 m</text>
+        <g fill="#ffd600"><path id="f" d="M330 382q30-26 62 0l20-14v28l-20-14q-32 26-62 0z"/><use href="#f" x="50" y="46"/><use href="#f" x="-34" y="58"/><use href="#f" x="30" y="96"/></g>
+        <!-- turtle -->
+        <g><path d="M96 446l-34 34 42-10zM150 446l24 40-46-18z" fill="#0f7a3a"/><ellipse cx="120" cy="438" rx="52" ry="26" fill="#16a34a"/><path d="M68 438q52 30 104 0-6 26-52 26t-52-26z" fill="#0f7a3a"/><circle cx="184" cy="432" r="14" fill="#22b85a"/><circle cx="188" cy="429" r="2.5" fill="#0a1440"/></g>
+        <text x="40" y="592" class="t2">Twilight zone</text><text x="40" y="620" class="t3">200 to 1,000 m</text>
+        <!-- whale -->
+        <path d="M70 742q40-88 190-86 150 4 188 74 24-10 30-46 26 12 24 40 20-14 34-6-10 50-66 56-60 62-196 58-150-4-204-90z" fill="#0b2a78"/>
+        <path d="M76 752q70 34 210 30 90-2 150-34-60 74-168 72-140 0-192-68z" fill="#8fb4ea"/>
+        <path d="M218 794q-8 56-54 72-4-48 20-76z" fill="#081f5c"/><circle cx="138" cy="726" r="5" fill="#fff"/>
+        <path d="M100 768q60 18 110 16M112 782q50 14 96 14" stroke="#0b2a78" stroke-width="3" fill="none"/>
+        <text x="40" y="950" class="t2">Midnight zone</text><text x="40" y="978" class="t3">1,000 to 4,000 m</text>
+        <!-- jelly -->
+        <g><path d="M92 1090q0-56 50-56t50 56q-12 12-25 0-12 12-25 0-12 12-25 0-13 12-25 0z" fill="#c77dff"/><path d="M142 1034q50 0 50 56-12 12-25 0 0-46-25-56z" fill="#9b4be0"/><path d="M108 1100q-14 40 4 74M132 1100q14 40-4 90M156 1100q-14 40 4 84M178 1100q14 36-2 66" stroke="#c77dff" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+        <!-- angler -->
+        <circle cx="288" cy="1086" r="86" fill="url(#glow)"/>
+        <path d="M288 1086q30-60 78-18" stroke="#26346e" stroke-width="6" fill="none"/><circle cx="288" cy="1088" r="11" fill="#ffe875"/>
+        <path d="M322 1132q34-76 104-60 40 10 54 44l36-28v84l-36-26q-22 52-82 48-54-4-76-32l44-14z" fill="#26346e"/>
+        <path d="M322 1132l44 16-44 14q30 30 76 32 60 4 82-48-60 26-114-4z" fill="#18224f"/>
+        <path d="M330 1134l6 13 6-9 6 13 6-9 5 9zM330 1160l7-12 6 9 7-11 6 7z" fill="#fff"/><circle cx="392" cy="1106" r="11" fill="#fff"/><circle cx="389" cy="1107" r="5" fill="#0a1440"/>
+        <text x="40" y="1286" class="t2">The abyss</text><text x="40" y="1314" class="t3">4,000 m and below</text>
+        <!-- floor -->
+        <path d="M0 1430q90-40 190-14t190-8 140 4v88H0z" fill="#3a3f78"/><path d="M0 1464q120-30 260-8t260-10v54H0z" fill="#252a5c"/>
+        <path d="M360 1414q-4-50 12-62 20 12 14 62zM392 1416q0-34 14-40 16 8 10 42z" fill="#e8602d"/><path d="M376 1354q14 14 10 60h-10zM407 1377q12 10 9 41h-9z" fill="#b8431a"/>
+        <path d="M80 1440l12-22 22-6-14-18 8-24 20 14 22-12v24l20 14-24 10-4 26-20-16z" fill="#ff8c00"/>
+      </svg>
+      <span class="corner a" aria-hidden="true"></span><span class="corner b" aria-hidden="true"></span>
+      <span class="tip t-a">Click the top-left corner</span>
+      <span class="tip t-m">Scroll at a normal pace</span>
+      <span class="tip t-b">Click the bottom-right corner</span>
+    </div>
+    <figcaption>Illustration of one scrolling capture</figcaption>
+  </figure>
+
+  <section class="ways">
+    <h2>Three ways to capture</h2>
+    <dl>
+      <div><dt><kbd>PrtSc</kbd> then drag</dt><dd><b>An area.</b> The screen freezes, you draw a box, and a small menu asks what to do with it. Press Enter to just copy.</dd></div>
+      <div><dt><kbd>PrtSc</kbd> then click</dt><dd><b>A whole monitor.</b> One click grabs the screen your mouse is on.</dd></div>
+      <div><dt><kbd>Shift</kbd> <kbd>PrtSc</kbd></dt><dd><b>A long page.</b> Pinned headers and footers aren't repeated, scrolling back up is fine, and your corner clicks never press anything on the page. It holds up to 30,000 pixels, about 30 screens on a 1080p monitor.</dd></div>
+    </dl>
+    <p>Pages with video, animated ads or content that rearranges itself can make it lose track. When that happens the label turns orange; scroll back up a little and carry on.</p>
+  </section>
+</div>
+
+<section class="markup" id="markup">
+  <div class="words">
+    <h2>Point at the thing that matters</h2>
+    <p>Boxes, arrows, freehand pen, highlighter, text, check and X stamps. Everything you draw can be moved, resized, recolored or deleted until you save.</p>
+    <p><b>Redact is permanent.</b> It paints solid black into the saved image, so what was underneath is gone from the file.</p>
+  </div>
+  <div class="editor" role="img" aria-label="Illustration of the editor: a receipt with a boxed total, an arrow, a highlighted line, a check stamp and a redacted card number">
+    <div class="tools" aria-hidden="true"><span>Select</span><span>Box</span><span class="on">Arrow</span><span>Pen</span><span>Highlight</span><span>Text</span><span class="g">✔</span><span class="r">✖</span><span>Redact</span></div>
+    <svg viewBox="0 0 640 400" aria-hidden="true">
+      <rect x="60" y="24" width="330" height="376" fill="#0003"/><rect x="50" y="16" width="330" height="384" fill="#fff"/>
+      <g class="rc"><text x="78" y="62" class="h">Corner Bakery</text><text x="78" y="86" fill="#666">Sample receipt</text>
+      <text x="78" y="134">Sourdough loaf</text><text x="352" y="134" class="e">$7.50</text>
+      <text x="78" y="168">Two almond croissants</text><text x="352" y="168" class="e">$9.00</text>
+      <text x="78" y="202">Coffee</text><text x="352" y="202" class="e">$3.50</text>
+      <path d="M78 224h274" stroke="#bbb" stroke-dasharray="4 4"/>
+      <text x="78" y="262" class="h">Total</text><text x="352" y="262" class="e h">$20.00</text>
+      <text x="78" y="312">Card</text></g>
+      <rect x="72" y="149" width="288" height="28" fill="#ffe600" opacity=".43"/>
+      <rect x="264" y="236" width="98" height="38" fill="none" stroke="#e81e25" stroke-width="5"/>
+      <path d="M474 318q-22-46-78-58" stroke="#e81e25" stroke-width="6" fill="none"/><path d="M370 256l32-10-6 28z" fill="#e81e25"/>
+      <text x="420" y="352" class="note">Split this two ways?</text>
+      <rect x="190" y="294" width="162" height="26" fill="#000"/>
+      <path d="M78 350l14 16 28-34" stroke="#16a34a" stroke-width="9" fill="none"/>
+      <g fill="#fff" stroke="#0078d7" stroke-width="2"><circle cx="370" cy="256" r="6"/><circle cx="474" cy="318" r="6"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="safety" id="safety">
+  <h2>Is it safe to run?</h2>
+  <p class="big">Windows will show a blue "Windows protected your PC" screen the first time. That's because SnapScroll isn't code-signed yet, so Windows has no publisher to check. If you're happy to go ahead, choose <b>More info</b>, then <b>Run anyway</b>.</p>
+  <ul>
+    <li><b>It never goes online.</b> No account, no tracking, no update checks. Your screenshots stay on your PC.</li>
+    <li><b>It doesn't ask for admin rights.</b> There's no installer. To remove it, turn off "Start with Windows" if you used it, exit, and delete the file.</li>
+    <li><b>You can check it yourself.</b> The <a href="https://github.com/ashot12/SnapScroll">code is public</a>, and GitHub builds each release from it. See <a href="https://github.com/ashot12/SnapScroll/blob/main/SECURITY.md">everything it touches</a>.</li>
+  </ul>
+</section>
+
+<section class="get">
+  <div>
+    <h2>Try the beta</h2>
+    <p>It's early, so things may break. If something looks off, <a href="https://github.com/ashot12/SnapScroll/issues">tell us what happened</a>.</p>
+    <p>If Windows 11 opens Snipping Tool when you press PrtSc, go to Settings, Accessibility, Keyboard and turn off "Use the Print screen key to open screen capture".</p>
+  </div>
+  <a class="btn" data-download href="https://github.com/ashot12/SnapScroll/releases/download/v0.3.1/SnapScroll-v0.3.1.zip">Download for Windows</a>
+</section>
+</main>
+<footer><span>SnapScroll</span><a href="https://github.com/ashot12/SnapScroll/releases">All versions</a><a href="https://github.com/ashot12/SnapScroll/blob/main/CHANGELOG.md">What's new</a><a href="https://github.com/ashot12/SnapScroll/issues">Report a problem</a></footer>
+</body>
+</html>
